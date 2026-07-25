@@ -36,11 +36,9 @@
       });
 
       function renderCursorLoop() {
-        // High-speed lerp for inner dot
         dotX += (mouseX - dotX) * 0.45;
         dotY += (mouseY - dotY) * 0.45;
 
-        // Smooth trailing lerp for outer aura ring
         ringX += (mouseX - ringX) * 0.18;
         ringY += (mouseY - ringY) * 0.18;
 
@@ -51,9 +49,9 @@
       }
       requestAnimationFrame(renderCursorLoop);
 
-      // Expand cursor when hovering over interactive elements
+      // Expand cursor when hovering over any interactive elements or cards
       const hoverTargets = document.querySelectorAll(
-        'a, button, input, select, textarea, .glass-card, .portfolio-card, .tab-btn, .accordion-header, .estimator-option-btn'
+        'a, button, input, select, textarea, .glass-card, .service-card, .portfolio-card, .stat-card, .process-card, .blog-card, .tab-btn, .accordion-header, .estimator-option-btn'
       );
 
       hoverTargets.forEach((target) => {
@@ -63,13 +61,13 @@
     }
 
     /* ------------------------------------------------------------------------
-       2. MOUSE SPOTLIGHT TRACKING ON CARDS
+       2. MOUSE SPOTLIGHT TRACKING ON EVERY SINGLE CARD CLASS
        ------------------------------------------------------------------------ */
-    const interactiveCards = document.querySelectorAll(
-      '.glass-card, .service-card, .portfolio-card, .stat-card, .process-card, .blog-card'
+    const allCards = document.querySelectorAll(
+      '.glass-card, .service-card, .portfolio-card, .stat-card, .process-card, .blog-card, .estimator-option-btn, .accordion-item, .mockup-card-item'
     );
 
-    interactiveCards.forEach((card) => {
+    allCards.forEach((card) => {
       card.addEventListener('mousemove', (e) => {
         const rect = card.getBoundingClientRect();
         const x = e.clientX - rect.left;

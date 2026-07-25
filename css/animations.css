@@ -1,5 +1,5 @@
 /* ============================================================================
-   ALLURITE LUXURY DESIGN SYSTEM — ANIMATIONS & SECTION BACKGROUND GLOWS
+   ALLURITE LUXURY DESIGN SYSTEM — ANIMATIONS & UNIVERSAL CARD HOVER MOTIONS
    ============================================================================ */
 
 /* ----------------------------------------------------------------------------
@@ -50,6 +50,13 @@
   }
 }
 
+/* Icon Ripple Bounce Spin */
+@keyframes iconBounceSpin {
+  0% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.22) rotate(-10deg); }
+  100% { transform: scale(1.12) rotate(-5deg); }
+}
+
 /* Beacon Pulse Dot */
 @keyframes beaconPulse {
   0% { box-shadow: 0 0 0 0 rgba(0, 210, 255, 0.8); }
@@ -96,7 +103,7 @@
 }
 
 /* ----------------------------------------------------------------------------
-   3. SPOTLIGHT MOUSE CURSOR EFFECT ON CARDS
+   3. UNIVERSAL SPOTLIGHT & HOVER ANIMATION FOR EVERY SINGLE CARD
    ---------------------------------------------------------------------------- */
 .glass-card,
 .service-card,
@@ -104,16 +111,31 @@
 .stat-card,
 .process-card,
 .tech-card,
-.blog-card {
+.blog-card,
+.estimator-option-btn,
+.accordion-item,
+.mockup-card-item {
   position: relative;
   overflow: hidden;
   --mouse-x: 50%;
   --mouse-y: 50%;
   z-index: 1;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.35s ease,
+              box-shadow 0.35s ease,
+              background 0.35s ease;
+  will-change: transform;
 }
 
+/* Radial Spotlight Cursor Layer on Every Card */
 .glass-card::before,
-.portfolio-card::before {
+.service-card::before,
+.portfolio-card::before,
+.stat-card::before,
+.process-card::before,
+.blog-card::before,
+.estimator-option-btn::before,
+.accordion-item::before {
   content: '';
   position: absolute;
   top: 0;
@@ -121,22 +143,33 @@
   width: 100%;
   height: 100%;
   background: radial-gradient(
-    500px circle at var(--mouse-x) var(--mouse-y),
-    rgba(0, 210, 255, 0.16),
-    transparent 40%
+    550px circle at var(--mouse-x) var(--mouse-y),
+    rgba(0, 210, 255, 0.2),
+    transparent 45%
   );
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.35s ease;
   z-index: 1;
 }
 
 .glass-card:hover::before,
-.portfolio-card:hover::before {
+.service-card:hover::before,
+.portfolio-card:hover::before,
+.stat-card:hover::before,
+.process-card:hover::before,
+.blog-card:hover::before,
+.estimator-option-btn:hover::before,
+.accordion-item:hover::before {
   opacity: 1;
 }
 
-.glass-card::after {
+/* Sweeping Border Beam Light Highlight on Card Hover */
+.glass-card::after,
+.service-card::after,
+.portfolio-card::after,
+.process-card::after,
+.blog-card::after {
   content: '';
   position: absolute;
   top: 0;
@@ -155,39 +188,46 @@
   z-index: 2;
 }
 
-.glass-card:hover::after {
+.glass-card:hover::after,
+.service-card:hover::after,
+.portfolio-card:hover::after,
+.process-card:hover::after,
+.blog-card:hover::after {
   opacity: 1;
   animation: borderBeamSweep 2s linear infinite;
 }
 
-/* ----------------------------------------------------------------------------
-   4. CARD HOVER MOTION & ICON ANIMATIONS
-   ---------------------------------------------------------------------------- */
-.glass-card,
-.service-card,
-.portfolio-card {
-  transition: transform 0.3s var(--ease-out-cubic),
-              border-color 0.3s var(--ease-out-cubic),
-              box-shadow 0.3s var(--ease-out-cubic);
+/* UNIVERSAL CARD HOVER ELEVATION & GLOW ACCENT */
+.glass-card:hover,
+.service-card:hover,
+.portfolio-card:hover,
+.stat-card:hover,
+.process-card:hover,
+.blog-card:hover,
+.estimator-option-btn:hover,
+.accordion-item:hover {
+  transform: translateY(-8px) scale(1.018);
+  border-color: rgba(0, 240, 255, 0.6) !important;
+  box-shadow: 0 20px 45px -10px rgba(0, 210, 255, 0.28), 0 0 30px rgba(0, 0, 0, 0.9) !important;
 }
 
-.glass-card:hover {
-  transform: translateY(-6px);
-  border-color: rgba(0, 240, 255, 0.5) !important;
-  box-shadow: 0 15px 35px -5px rgba(0, 210, 255, 0.2), 0 0 20px rgba(0, 0, 0, 0.8) !important;
+/* Icon Ripple Animation inside Any Card */
+.service-card-icon,
+.stat-card i,
+.glass-card i,
+.portfolio-card i {
+  transition: transform 0.35s var(--ease-spring),
+              background 0.35s ease,
+              color 0.35s ease,
+              box-shadow 0.35s ease;
 }
 
-.service-card-icon {
-  transition: transform 0.3s var(--ease-out-cubic),
-              background 0.3s var(--ease-out-cubic),
-              color 0.3s var(--ease-out-cubic);
-}
-
-.glass-card:hover .service-card-icon {
-  transform: scale(1.1);
+.glass-card:hover .service-card-icon,
+.service-card:hover .service-card-icon {
+  animation: iconBounceSpin 0.5s forwards;
   background: linear-gradient(135deg, #00F0FF 0%, #00D2FF 100%) !important;
   color: #040914 !important;
-  box-shadow: 0 0 20px rgba(0, 210, 255, 0.6) !important;
+  box-shadow: 0 0 25px rgba(0, 210, 255, 0.75) !important;
 }
 
 .glass-card:hover .service-card-icon i,
@@ -196,7 +236,7 @@
 }
 
 /* ----------------------------------------------------------------------------
-   5. OBSERVER REVEAL UTILITIES
+   4. OBSERVER REVEAL UTILITIES
    ---------------------------------------------------------------------------- */
 .reveal-up {
   opacity: 0;
