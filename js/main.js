@@ -7,9 +7,20 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ------------------------------------------------------------------------
      1. LUCIDE ICONS INITIALIZATION
      ------------------------------------------------------------------------ */
-  if (typeof lucide !== 'undefined' && lucide.createIcons) {
-    lucide.createIcons();
+  /* ------------------------------------------------------------------------
+     1. LUCIDE ICONS INITIALIZATION (Robust fallback for cached / slow CDN)
+     ------------------------------------------------------------------------ */
+  function initLucideIcons() {
+    if (typeof lucide !== 'undefined' && lucide.createIcons) {
+      lucide.createIcons();
+    }
   }
+
+  initLucideIcons();
+  window.addEventListener('load', initLucideIcons);
+  // Retry after 500ms and 1500ms in case CDN script loads asynchronously
+  setTimeout(initLucideIcons, 500);
+  setTimeout(initLucideIcons, 1500);
 
   /* ------------------------------------------------------------------------
      2. ACCORDION CONTROLLER

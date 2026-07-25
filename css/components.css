@@ -225,7 +225,7 @@
   opacity: 0;
   visibility: hidden;
   max-height: 80vh;
-  overflow-y.auto;
+  overflow-y: auto;
   pointer-events: none;
 }
 

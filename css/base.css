@@ -267,3 +267,12 @@ body.cursor-hover .custom-cursor-outline {
     display: none !important;
   }
 }
+
+/* Lucide Icons Base Styling & Fallback */
+i[data-lucide], svg.lucide {
+  display: inline-block;
+  vertical-align: middle;
+  width: 1em;
+  height: 1em;
+  stroke-width: 2;
+}
