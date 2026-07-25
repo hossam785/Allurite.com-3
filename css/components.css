@@ -164,9 +164,40 @@
   background: rgba(0, 210, 255, 0.15);
 }
 
+/* Responsive Header Rules for Mobile Devices */
 @media (max-width: 992px) {
   .nav-menu { display: none; }
   .mobile-menu-toggle { display: flex; }
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    height: 60px;
+    padding: 0 var(--space-4);
+  }
+  
+  .site-header.is-scrolled .nav-container {
+    height: 56px;
+  }
+
+  .brand-logo-mark {
+    width: 32px;
+    height: 32px;
+  }
+
+  .brand-logo-text {
+    font-size: 1.25rem;
+  }
+
+  /* Hide CTA button inside mobile header to prevent overlapping with logo */
+  .nav-actions .btn-primary {
+    display: none !important;
+  }
+
+  .mobile-menu-toggle {
+    width: 38px;
+    height: 38px;
+  }
 }
 
 /* ----------------------------------------------------------------------------
@@ -194,19 +225,19 @@
   opacity: 0;
   visibility: hidden;
   max-height: 80vh;
-  overflow-y: auto;
+  overflow-y.auto;
   pointer-events: none;
 }
 
 .mobile-drawer.is-active {
-  top: 90px; /* Slides down right below header bar */
+  top: 80px; /* Slides down right below mobile header bar */
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
 }
 
 .site-header.is-scrolled + .mobile-drawer.is-active {
-  top: 75px;
+  top: 72px;
 }
 
 .mobile-drawer-backdrop {
