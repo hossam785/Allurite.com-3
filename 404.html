@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — الصفحة غير موجودة | Allurite</title>
+  
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body style="min-height: 100vh; display: flex; flex-direction: column; justify-content: space-between;" data-theme="dark">
+
+  <div class="grid-pattern-bg"></div>
+  <div class="ambient-glow-orb ambient-glow-cyan" style="top: 20%; left: 50%; transform: translateX(-50%);"></div>
+
+  <!-- FLOATING GLASS HEADER -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-logo-mark">
+          <i data-lucide="triangle" style="transform: rotate(180deg); fill: currentColor; width: 20px; height: 20px;"></i>
+        </div>
+        <span class="brand-logo-text" style="direction: ltr; display: inline-block;">Allu<span>rite</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main style="display:flex; align-items:center; justify-content:center; flex:1; padding-top: clamp(8rem, 12vw, 10rem);">
+    <div class="container text-center">
+      <div class="glass-card" style="max-width: 640px; margin: 0 auto; padding: var(--space-12);">
+        <div style="font-family: var(--font-display); font-size: clamp(5rem, 10vw, 8rem); font-weight: 800; color: var(--primary); line-height: 1; margin-bottom: var(--space-2); text-shadow: var(--glow-cyan-lg);">
+          404
+        </div>
+        <h1 class="h2" style="margin-bottom: var(--space-4);">الصفحة غير موجودة في المدار الرقمي</h1>
+        <p style="margin: 0 auto var(--space-8) auto; color: var(--text-secondary);">
+          يبدو أن الرابط أو المسار الذي طلبته غير موجود أو تم نقله إلى موقع آخر ضمن بنيتنا السحابية.
+        </p>
+
+        <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;">
+          <a href="index.html" class="btn btn-primary btn-lg">
+            <i data-lucide="home"></i>
+            <span>العودة للصفحة الرئيسية</span>
+          </a>
+          <a href="contact.html" class="btn btn-glass btn-lg">
+            <span>التواصل مع الدعم الفني</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" style="padding-top: var(--space-6);">
+    <div class="container text-center" style="font-size: var(--fs-sm); color: var(--text-muted);">
+      © 2026 شركة Allurite للحلول البرمجية (Allurite Technologies Inc). جميع الحقوق محفوظة.
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

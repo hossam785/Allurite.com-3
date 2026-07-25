@@ -1,0 +1,225 @@
+/* ============================================================================
+   ALLURITE LUXURY DESIGN SYSTEM — ANIMATIONS & SECTION BACKGROUND GLOWS
+   ============================================================================ */
+
+/* ----------------------------------------------------------------------------
+   1. ADVANCED KEYFRAME ANIMATIONS
+   ---------------------------------------------------------------------------- */
+
+/* Mobile Nav Link Cascade Entry */
+@keyframes navLinkCascade {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Ambient Glowing Pulse */
+@keyframes ambientPulse {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.15);
+  }
+}
+
+/* Border Beam Light Sweep */
+@keyframes borderBeamSweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+/* Floating Card Idle Float */
+@keyframes floatCardIdle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Beacon Pulse Dot */
+@keyframes beaconPulse {
+  0% { box-shadow: 0 0 0 0 rgba(0, 210, 255, 0.8); }
+  70% { box-shadow: 0 0 0 12px rgba(0, 210, 255, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 210, 255, 0); }
+}
+
+/* ----------------------------------------------------------------------------
+   2. SECTION-ATTACHED BACKGROUND GRID & AMBIENT GLOW ORBS
+   ---------------------------------------------------------------------------- */
+.grid-pattern-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(rgba(0, 210, 255, 0.07) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(0, 210, 255, 0.07) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.75;
+}
+
+.ambient-glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+  z-index: 0;
+  animation: ambientPulse 7s infinite ease-in-out;
+}
+
+.ambient-glow-cyan {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(0, 210, 255, 0.28) 0%, rgba(0, 210, 255, 0) 70%);
+}
+
+.ambient-glow-purple {
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.25) 0%, rgba(124, 58, 237, 0) 70%);
+}
+
+/* ----------------------------------------------------------------------------
+   3. SPOTLIGHT MOUSE CURSOR EFFECT ON CARDS
+   ---------------------------------------------------------------------------- */
+.glass-card,
+.service-card,
+.portfolio-card,
+.stat-card,
+.process-card,
+.tech-card,
+.blog-card {
+  position: relative;
+  overflow: hidden;
+  --mouse-x: 50%;
+  --mouse-y: 50%;
+  z-index: 1;
+}
+
+.glass-card::before,
+.portfolio-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    500px circle at var(--mouse-x) var(--mouse-y),
+    rgba(0, 210, 255, 0.16),
+    transparent 40%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+}
+
+.glass-card:hover::before,
+.portfolio-card:hover::before {
+  opacity: 1;
+}
+
+.glass-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--primary-bright),
+    var(--accent-purple),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 2;
+}
+
+.glass-card:hover::after {
+  opacity: 1;
+  animation: borderBeamSweep 2s linear infinite;
+}
+
+/* ----------------------------------------------------------------------------
+   4. CARD HOVER MOTION & ICON ANIMATIONS
+   ---------------------------------------------------------------------------- */
+.glass-card,
+.service-card,
+.portfolio-card {
+  transition: transform 0.3s var(--ease-out-cubic),
+              border-color 0.3s var(--ease-out-cubic),
+              box-shadow 0.3s var(--ease-out-cubic);
+}
+
+.glass-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 240, 255, 0.5) !important;
+  box-shadow: 0 15px 35px -5px rgba(0, 210, 255, 0.2), 0 0 20px rgba(0, 0, 0, 0.8) !important;
+}
+
+.service-card-icon {
+  transition: transform 0.3s var(--ease-out-cubic),
+              background 0.3s var(--ease-out-cubic),
+              color 0.3s var(--ease-out-cubic);
+}
+
+.glass-card:hover .service-card-icon {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #00F0FF 0%, #00D2FF 100%) !important;
+  color: #040914 !important;
+  box-shadow: 0 0 20px rgba(0, 210, 255, 0.6) !important;
+}
+
+.glass-card:hover .service-card-icon i,
+.glass-card:hover .service-card-icon svg {
+  color: #040914 !important;
+}
+
+/* ----------------------------------------------------------------------------
+   5. OBSERVER REVEAL UTILITIES
+   ---------------------------------------------------------------------------- */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s var(--ease-out-cubic), transform 0.6s var(--ease-out-cubic);
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.6s var(--ease-out-cubic), transform 0.6s var(--ease-out-cubic);
+}
+
+.is-revealed {
+  opacity: 1 !important;
+  transform: translateY(0) scale(1) !important;
+}
+
+.beacon-dot {
+  width: 9px;
+  height: 9px;
+  background-color: var(--primary-bright);
+  border-radius: 50%;
+  display: inline-block;
+  animation: beaconPulse 2s infinite;
+}

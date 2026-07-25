@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allurite — شركة تطوير البرمجيات وحلول الذكاء الاصطناعي الفاخرة</title>
+  <meta name="description" content="ألورايت (Allurite) هي شركة برمجيات متخصصة في تصميم وتطوير المنصات الرقمية الحديثة، تطبيقات الموبايل، أنظمة SaaS السحابية، وحلول الذكاء الاصطناعي للشركات.">
+  
+  <!-- CSS Design System Assets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <!-- Lucide Icons Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body data-theme="dark">
+
+  <!-- FLOATING GLASS HEADER -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-logo-mark">
+          <i data-lucide="triangle" style="transform: rotate(180deg); fill: currentColor; width: 20px; height: 20px;"></i>
+        </div>
+        <span class="brand-logo-text" style="direction: ltr; display: inline-block;">Allu<span>rite</span></span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">الرئيسية</a></li>
+          <li><a href="about.html" class="nav-link">من نحن</a></li>
+          <li><a href="services.html" class="nav-link">خدماتنا</a></li>
+          <li><a href="portfolio.html" class="nav-link">أعمالنا</a></li>
+          <li><a href="careers.html" class="nav-link">الوظائف</a></li>
+          <li><a href="blog.html" class="nav-link">المدونة</a></li>
+          <li><a href="contact.html" class="nav-link">اتصل بنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">
+          <span>ابدأ مشروعك</span>
+          <i data-lucide="arrow-left"></i>
+        </a>
+
+        <button class="mobile-menu-toggle" aria-label="فتح القائمة">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER NAVIGATION -->
+  <div class="mobile-drawer">
+    <div>
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo-text" style="direction: ltr; display: inline-block;">Allu<span>rite</span></span>
+        </a>
+        <button class="mobile-drawer-close btn-icon" style="background:none; border:none; color:#FFF; cursor:pointer;">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">الرئيسية</a></li>
+        <li><a href="about.html" class="mobile-nav-link">من نحن</a></li>
+        <li><a href="services.html" class="mobile-nav-link">خدماتنا</a></li>
+        <li><a href="portfolio.html" class="mobile-nav-link">أعمالنا</a></li>
+        <li><a href="careers.html" class="mobile-nav-link">الوظائف</a></li>
+        <li><a href="blog.html" class="mobile-nav-link">المدونة</a></li>
+        <li><a href="contact.html" class="mobile-nav-link">اتصل بنا</a></li>
+      </ul>
+    </div>
+    <div style="margin-top: var(--space-8);">
+      <a href="contact.html" class="btn btn-primary" style="width: 100%;">احجز استشارة استراتيجية</a>
+    </div>
+  </div>
+  <div class="mobile-drawer-backdrop"></div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <!-- Background Grid & Glow directly inside Hero -->
+      <div class="grid-pattern-bg"></div>
+      <div class="ambient-glow-orb ambient-glow-cyan" style="top: 0; left: 50%; transform: translateX(-50%);"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge reveal-up">
+            <span class="beacon-dot"></span>
+            <span>الجيل القادم من الهندسة البرمجية وحلول الذكاء الاصطناعي</span>
+          </div>
+
+          <h1 class="hero-title reveal-up">
+            نبني <span class="text-gradient-cyan">المنصات الرقمية وحلول الـ AI</span> الفائقة للشركات الكبرى
+          </h1>
+
+          <p class="hero-subtitle reveal-up">
+            شركة Allurite هي شركة برمجيات متخصصة في تطوير أنظمة SaaS، تطبيقات الموبايل عالية السرعة، المواقع الإلكترونية الفاخرة، وبناء وكلاء الذكاء الاصطناعي للمؤسسات والشركات الناشئة.
+          </p>
+
+          <div class="hero-actions reveal-up">
+            <a href="services.html" class="btn btn-primary btn-lg">
+              <span>استكشف خدماتنا</span>
+              <i data-lucide="chevron-left"></i>
+            </a>
+            <a href="portfolio.html" class="btn btn-glass btn-lg">
+              <i data-lucide="layers"></i>
+              <span>شاهد دراسات الحالة</span>
+            </a>
+          </div>
+
+          <!-- HIGH-TECH CODE IDE TERMINAL MOCKUP -->
+          <div class="hero-mockup-wrapper reveal-scale">
+            <div class="hero-mockup-inner">
+              
+              <!-- Window IDE Header Bar -->
+              <div class="mockup-header-bar">
+                <div class="mockup-window-controls">
+                  <span class="mockup-dot mockup-dot-red"></span>
+                  <span class="mockup-dot mockup-dot-yellow"></span>
+                  <span class="mockup-dot mockup-dot-green"></span>
+                </div>
+
+                <div class="mockup-tabs-container">
+                  <div class="mockup-tab active">
+                    <i data-lucide="file-code-2" style="width: 14px; height: 14px; color: #00F0FF;"></i>
+                    <span>AlluriteEngine.ts</span>
+                  </div>
+                  <div class="mockup-tab">
+                    <i data-lucide="cpu" style="width: 14px; height: 14px; color: #A78BFA;"></i>
+                    <span>AI_Pipeline.py</span>
+                  </div>
+                </div>
+
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span class="badge badge-cyan" style="font-size: 11px;"><span class="beacon-dot"></span> Live Engine</span>
+                  <span class="badge badge-outline" style="font-size: 11px;">v2.4.0-release</span>
+                </div>
+              </div>
+
+              <!-- IDE Code Body with Syntax Highlighting -->
+              <div class="mockup-body-code">
+                <div class="code-editor-area">
+                  
+                  <div class="code-line">
+                    <span class="code-line-number">1</span>
+                    <span class="code-content"><span class="syn-kw">import</span> { <span class="syn-type">AlluriteEngine</span>, <span class="syn-type">AIAgent</span> } <span class="syn-kw">from</span> <span class="syn-str">'@allurite/core'</span>;</span>
+                  </div>
+
+                  <div class="code-line">
+                    <span class="code-line-number">2</span>
+                    <span class="code-content"><span class="syn-kw">import</span> { <span class="syn-type">CloudMesh</span> } <span class="syn-kw">from</span> <span class="syn-str">'@allurite/cloud-infrastructure'</span>;</span>
+                  </div>
+
+                  <div class="code-line">
+                    <span class="code-line-number">3</span>
+                    <span class="code-content"><span class="syn-cm">// Initializing Enterprise High-Performance AI Architecture</span></span>
+                  </div>
+
+                  <div class="code-line code-line-active">
+                    <span class="code-line-number">4</span>
+                    <span class="code-content"><span class="syn-kw">export async function</span> <span class="syn-fn">initializeEnterprisePipeline</span>() {</span>
+                  </div>
+
+                  <div class="code-line">
+                    <span class="code-line-number">5</span>
+                    <span class="code-content">  <span class="syn-kw">const</span> cluster = <span class="syn-kw">await</span> <span class="syn-type">CloudMesh</span>.<span class="syn-fn">connect</span>({ region: <span class="syn-str">'global-edge'</span>, nodes: <span class="syn-num">1420</span> });</span>
+                  </div>
+
+                  <div class="code-line">
+                    <span class="code-line-number">6</span>
+                    <span class="code-content">  <span class="syn-kw">const</span> aiAgent = <span class="syn-kw">new</span> <span class="syn-type">AIAgent</span>({ model: <span class="syn-str">'fine-tuned-rag-v4'</span>, latency: <span class="syn-str">'&lt; 50ms'</span> });</span>
+                  </div>
+
+                  <div class="code-line">
+                    <span class="code-line-number">7</span>
+                    <span class="code-content">  </span>
+                  </div>
+
+                  <div class="code-line">
+                    <span class="code-line-number">8</span>
+                    <span class="code-content">  <span class="syn-cm">// Executing Zero-Downtime SaaS Auto-Scaling</span></span>
+                  </div>
+
+                  <div class="code-line">
+                    <span class="code-line-number">9</span>
+                    <span class="code-content">  <span class="syn-kw">await</span> aiAgent.<span class="syn-fn">optimizeDatabaseIndexes</span>({ RLS: <span class="syn-kw">true</span>, isolation: <span class="syn-str">'strict'</span> });</span>
+                  </div>
+
+                  <div class="code-line">
+                    <span class="code-line-number">10</span>
+                    <span class="code-content">  <span class="syn-kw">return</span> cluster.<span class="syn-fn">deployWithSLA</span>({ uptimeGuarantee: <span class="syn-num">99.99</span> });</span>
+                  </div>
+
+                  <div class="code-line">
+                    <span class="code-line-number">11</span>
+                    <span class="code-content">}</span>
+                  </div>
+
+                </div>
+
+                <!-- Animated Typewriter Terminal Box -->
+                <div class="terminal-output-box">
+                  <div class="terminal-header">
+                    <span><i data-lucide="terminal" style="width:12px; height:12px; display:inline-block; vertical-align:middle;"></i> Allurite AI Build Terminal</span>
+                    <span>Status: Executing...</span>
+                  </div>
+                  <div id="live-terminal-typewriter">
+                    <div class="terminal-log-line">[0.012s] Initializing Allurite Engine v2.4.0...</div>
+                    <div class="terminal-log-line">[0.048s] Connecting 1,420 AWS distributed cloud nodes...</div>
+                    <div class="terminal-log-line">[0.092s] Fine-tuned RAG vector embeddings loaded.</div>
+                    <div class="terminal-log-line terminal-log-success">[0.125s] ✔ BUILD SUCCESSFUL — System Ready (SLA 99.99% Guaranteed).<span class="typewriter-cursor"></span></div>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANY STATISTICS SECTION -->
+    <section class="section section-sm">
+      <div class="container">
+        <div class="stats-grid glass-card">
+          <div class="stat-card">
+            <div class="stat-number">
+              <span data-count="150">150</span><span class="plus">+</span>
+            </div>
+            <div class="stat-label">منتج رقمي تم إطلاقه</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">
+              <span data-count="99">99</span><span class="plus">.9%</span>
+            </div>
+            <div class="stat-label">جاهزية السحابة SLA</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">
+              <span data-count="45">45</span><span class="plus">M$</span>
+            </div>
+            <div class="stat-label">أرباح مضاعفة للعملاء</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">
+              <span data-count="98">98</span><span class="plus">%</span>
+            </div>
+            <div class="stat-label">نسبة استبقاء العملاء</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE SERVICES SHOWCASE -->
+    <section class="section">
+      <div class="ambient-glow-orb ambient-glow-cyan" style="top: 20%; right: -100px;"></div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">قدراتنا الأساسية</span>
+          <h2>حلول هندسية مصممة للتوسع والنمو السريع</h2>
+          <p>نجمع بين جماليات الواجهات الحديثة، البنى التحتية السحابية الصارمة، وتقنيات الذكاء الاصطناعي التوليدي.</p>
+        </div>
+
+        <div class="grid grid-cols-4">
+          <!-- Service Card 1 -->
+          <div class="glass-card service-card reveal-up">
+            <div>
+              <div class="service-card-icon">
+                <i data-lucide="code-2"></i>
+              </div>
+              <h3 class="h4">تطبيقات الويب المخصصة</h3>
+              <p style="font-size: var(--fs-sm);">منصات فائقة السرعة مبنية بتقنيات Next.js و React لضمان سرعة تحميل أقل من ثانية وتجربة مستخدم استثنائية.</p>
+            </div>
+            <div style="margin-top: var(--space-4);">
+              <a href="services.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+                <span>اقرأ المزيد</span>
+                <i data-lucide="arrow-left"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="glass-card service-card reveal-up">
+            <div>
+              <div class="service-card-icon">
+                <i data-lucide="smartphone"></i>
+              </div>
+              <h3 class="h4">هندسة تطبيقات الموبايل</h3>
+              <p style="font-size: var(--fs-sm);">تطبيقات نيتيف وهجينة لأجهزة iOS و Android مبنية بتقنيات Flutter و Swift لأداء سلس للغاية.</p>
+            </div>
+            <div style="margin-top: var(--space-4);">
+              <a href="services.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+                <span>اقرأ المزيد</span>
+                <i data-lucide="arrow-left"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="glass-card service-card reveal-up">
+            <div>
+              <div class="service-card-icon">
+                <i data-lucide="cloud"></i>
+              </div>
+              <h3 class="h4">أنظمة SaaS و Microservices</h3>
+              <p style="font-size: var(--fs-sm);">بنى تحتية سحابية قابلة للتوسع، قواعد بيانات متعددة المستأجرين، وواجهات برمجية APIs مرنة.</p>
+            </div>
+            <div style="margin-top: var(--space-4);">
+              <a href="services.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+                <span>اقرأ المزيد</span>
+                <i data-lucide="arrow-left"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card 4 -->
+          <div class="glass-card service-card reveal-up">
+            <div>
+              <div class="service-card-icon">
+                <i data-lucide="bot"></i>
+              </div>
+              <h3 class="h4">الذكاء الاصطناعي و الـ ML</h3>
+              <p style="font-size: var(--fs-sm);">تطوير وتدريب نماذج الـ LLMs المخصصة، وكلاء الذكاء الاصطناعي الأوتوماتيكيين، وأتمتة مسارات العمل.</p>
+            </div>
+            <div style="margin-top: var(--space-4);">
+              <a href="services.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+                <span>اقرأ المزيد</span>
+                <i data-lucide="arrow-left"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED CASE STUDIES -->
+    <section class="section" style="background: var(--bg-surface-elevated);">
+      <div class="ambient-glow-orb ambient-glow-purple" style="top: 30%; left: -100px;"></div>
+      <div class="container">
+        <div class="section-header text-right" style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:var(--space-4);">
+          <div>
+            <span class="section-tag">معرض المشاريع</span>
+            <h2>أثر رقمي ملموس لكبرى الشركات</h2>
+          </div>
+          <a href="portfolio.html" class="btn btn-glass">
+            <span>استكشف كافة المشاريع</span>
+            <i data-lucide="arrow-left"></i>
+          </a>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Case Study 1 -->
+          <div class="portfolio-card reveal-up">
+            <div class="portfolio-thumb">
+              <div style="text-align:center; padding:var(--space-6);">
+                <i data-lucide="cpu" style="width:64px; height:64px; color:var(--primary); margin-bottom:12px;"></i>
+                <h3 style="color:#FFF; margin:0;">منصة أورا Aura SaaS</h3>
+              </div>
+              <div class="portfolio-thumb-overlay">
+                <a href="portfolio.html" class="btn btn-primary btn-sm">عرض دراسة الحالة</a>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <div class="portfolio-category">أنظمة SaaS والبنى السحابية</div>
+              <h3 class="portfolio-title">توسيع منصة تحليلات سحابية للمؤسسات</h3>
+              <p style="font-size: var(--fs-sm); color: var(--text-secondary);">إعادة تصميم البنية التحتية لتستوعب أكثر من 10 مليون حدث يومياً مع تخفيض تكاليف التشغيل بنسبة 40%.</p>
+              <div style="display:flex; gap:var(--space-2); margin-top:var(--space-4);">
+                <span class="badge badge-cyan">Next.js</span>
+                <span class="badge badge-outline">AWS ECS</span>
+                <span class="badge badge-purple">PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case Study 2 -->
+          <div class="portfolio-card reveal-up">
+            <div class="portfolio-thumb" style="background: linear-gradient(135deg, #060A14 0%, #111827 50%, #7C3AED 100%);">
+              <div style="text-align:center; padding:var(--space-6);">
+                <i data-lucide="sparkles" style="width:64px; height:64px; color:#A78BFA; margin-bottom:12px;"></i>
+                <h3 style="color:#FFF; margin:0;">محرك نيكسوس Nexus AI</h3>
+              </div>
+              <div class="portfolio-thumb-overlay">
+                <a href="portfolio.html" class="btn btn-primary btn-sm">عرض دراسة الحالة</a>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <div class="portfolio-category">الذكاء الاصطناعي الطبي</div>
+              <h3 class="portfolio-title">نظام التشخيص والمساعد الذكي المستقل</h3>
+              <p style="font-size: var(--fs-sm); color: var(--text-secondary);">بناء وكلاء ذكاء اصطناعي لمساعدة مقدمي الرعاية الصحية في تلخيص السجلات الطبية بدقة 99.4%.</p>
+              <div style="display:flex; gap:var(--space-2); margin-top:var(--space-4);">
+                <span class="badge badge-purple">Python</span>
+                <span class="badge badge-cyan">OpenAI API</span>
+                <span class="badge badge-outline">FastAPI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DELIVERY PROCESS METHODOLOGY -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">منهجية العمل</span>
+          <h2>كيف نبني البرمجيات الدقيقة؟</h2>
+          <p>مسار عمل دقيق مكون من 4 مراحل يضمن الالتزام التام بالمواعيد، أعلى معايير الأمان، وجودة بصرية مبهرة.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="glass-card process-card reveal-up">
+            <span class="process-step-badge">المرحلة 01</span>
+            <h3 class="process-title">الاكتشاف والاستراتيجية</h3>
+            <p style="font-size:var(--fs-sm);">تحديد أهداف العمل، دراسة تجربة المستخدم، وتحديد المتطلبات التقنية والبنية السحابية.</p>
+          </div>
+
+          <div class="glass-card process-card reveal-up">
+            <span class="process-step-badge">المرحلة 02</span>
+            <h3 class="process-title">نظام التصميم والـ UX</h3>
+            <p style="font-size:var(--fs-sm);">إنشاء الواجهات الفاخرة، النماذج التفاعلية، حركات الماوس الدقيقة، ودليل الهوية البصرية.</p>
+          </div>
+
+          <div class="glass-card process-card reveal-up">
+            <span class="process-step-badge">المرحلة 03</span>
+            <h3 class="process-title">التطوير عالي السرعة</h3>
+            <p style="font-size:var(--fs-sm);">كتابة كود برمجي نظيف، مراجعات مستمرة للأمان، واختبارات قياس الأداء التلقائية.</p>
+          </div>
+
+          <div class="glass-card process-card reveal-up">
+            <span class="process-step-badge">المرحلة 04</span>
+            <h3 class="process-title">الإطلاق والتوسع السحابي</h3>
+            <p style="font-size:var(--fs-sm);">نشر المشروع عبر شبكات السحابة بدون أي توقف Zero-downtime، والمتابعة المستمرة للأداء.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE ESTIMATOR WIDGET SECTION -->
+    <section class="section" style="background: var(--bg-surface-elevated);">
+      <div class="ambient-glow-orb ambient-glow-cyan" style="bottom: 10%; right: 10%;"></div>
+      <div class="container container-lg">
+        <div class="section-header">
+          <span class="section-tag">حاسبة نطاق التكلفة الفورية</span>
+          <h2>احسب النطاق التقديري لمشروعك</h2>
+          <p>حدد ركيزة مشروعك الأساسية لاحتساب تقدير أولي للميزانية والجدول الزمني.</p>
+        </div>
+
+        <div id="project-estimator" class="estimator-wrapper reveal-scale">
+          <h3 style="margin-bottom: var(--space-4); font-size: var(--fs-lg);">1. اختر نوع الخدمة المطلوبة</h3>
+          
+          <div class="estimator-options-grid">
+            <button class="estimator-option-btn is-selected" data-service-cost="7500">
+              <div style="font-weight:var(--fw-bold); margin-bottom:4px;">تطبيق ويب مخصص</div>
+              <div style="font-size:12px; color:var(--text-secondary);">Next.js / React / Headless</div>
+            </button>
+
+            <button class="estimator-option-btn" data-service-cost="12000">
+              <div style="font-weight:var(--fw-bold); margin-bottom:4px;">تطبيق موبايل للشركات</div>
+              <div style="font-size:12px; color:var(--text-secondary);">iOS & Android (Flutter/Swift)</div>
+            </button>
+
+            <button class="estimator-option-btn" data-service-cost="18000">
+              <div style="font-weight:var(--fw-bold); margin-bottom:4px;">نظام SaaS و ذكاء اصطناعي</div>
+              <div style="font-size:12px; color:var(--text-secondary);">بنية سحابية و وكلاء LLMs</div>
+            </button>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border-light); padding-top:var(--space-6); flex-wrap:wrap; gap:var(--space-4);">
+            <div>
+              <div style="font-size:var(--fs-xs); color:var(--text-muted); text-transform:uppercase;">الاستثمار التقديري المبدئي</div>
+              <div id="estimated-cost-display" style="font-family:var(--font-display); font-size:var(--fs-3xl); font-weight:var(--fw-extrabold); color:var(--primary);">$7,500</div>
+            </div>
+            <a href="contact.html" class="btn btn-primary btn-lg">
+              <span>احجز جلسة استشارة</span>
+              <i data-lucide="calendar"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION SECTION -->
+    <section class="section">
+      <div class="container container-md">
+        <div class="section-header">
+          <span class="section-tag">لديك استفسارات؟</span>
+          <h2>الأسئلة الشائعة</h2>
+        </div>
+
+        <div class="accordion">
+          <div class="accordion-item is-open">
+            <button class="accordion-header">
+              <span>ما هي المدة الزمنية المعتادة لبناء وتطوير المشروع في Allurite؟</span>
+              <i data-lucide="chevron-down" class="accordion-icon"></i>
+            </button>
+            <div class="accordion-content" style="max-height: 200px;">
+              تستغرق معظم تطبيقات الويب والمشاريع الأولية MVPs بين 4 إلى 8 أسابيع، بينما تتطلب أنظمة SaaS السحابية المعقدة وحلول الذكاء الاصطناعي المخصصة ما بين 8 إلى 16 أسبوعاً حسب المتطلبات.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>هل تقدمون خدمات الدعم الفني والصيانة بعد الإطلاق؟</span>
+              <i data-lucide="chevron-down" class="accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              نعم، نقدم باقات دعم صيانة شهرية بمستوى SLA تغطي المراقبة السحابية على مدار 24/7، التحديثات الأمنية، إصلاح الأخطاء، والتطوير المستمر للميزات.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>كيف تضمن Allurite حماية الملكية الفكرية والحقوق للعميل؟</span>
+              <i data-lucide="chevron-down" class="accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              جميع الشفرات البرمجية المصدرية (Source Code)، التصاميم، والخوارزميات تصبح ملكاً خالصاً للعميل بنسبة 100% فور التسليم، ومحمية باتفاقية عدم إفصاح صارمة NDA.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DYNAMIC CTA BANNER -->
+    <section class="section" style="padding-bottom: clamp(6rem, 10vw, 10rem);">
+      <div class="container">
+        <div class="glass-card" style="background: linear-gradient(135deg, rgba(0, 210, 255, 0.15) 0%, var(--glass-bg) 100%); text-align: center; padding: clamp(3rem, 6vw, 6rem) var(--space-6);">
+          <span class="section-tag">ابدأ التحول الرقمي</span>
+          <h2 style="font-size: clamp(2rem, 4vw, 3.5rem); margin-bottom: var(--space-4);">هل أنت جاهز لبناء ميزتك الرقمية التالية؟</h2>
+          <p style="margin: 0 auto var(--space-8) auto;">شارك فريق Allurite الآن لبناء حلول برمجية ترتقي بعلامتك التجارية وتسبق منافسيك في السوق.</p>
+          <div style="display:flex; justify-content:center; gap:var(--space-4); flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-primary btn-lg">
+              <span>احجز مكالمة استراتيجية مجانية</span>
+              <i data-lucide="arrow-left"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LUXURY FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom: var(--space-4);">
+            <div class="brand-logo-mark">
+              <i data-lucide="triangle" style="transform: rotate(180deg); fill: currentColor; width: 18px; height: 18px;"></i>
+            </div>
+            <span class="brand-logo-text" style="direction: ltr; display: inline-block;">Allu<span>rite</span></span>
+          </a>
+          <p style="font-size: var(--fs-sm); max-width: 320px;">
+            شركة برمجيات متخصصة في تطوير المنصات الرقمية الحديثة، تطبيقات الموبايل، أنظمة SaaS السحابية، وحلول الذكاء الاصطناعي للشركات.
+          </p>
+        </div>
+
+        <!-- Navigation Column -->
+        <div>
+          <div class="footer-column-title">الشركة</div>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">من نحن</a></li>
+            <li><a href="services.html" class="footer-link">خدماتنا</a></li>
+            <li><a href="portfolio.html" class="footer-link">أعمالنا</a></li>
+            <li><a href="careers.html" class="footer-link">الوظائف</a></li>
+          </ul>
+        </div>
+
+        <!-- Solutions Column -->
+        <div>
+          <div class="footer-column-title">الحلول</div>
+          <ul class="footer-links">
+            <li><a href="services.html" class="footer-link">هندسة الويب</a></li>
+            <li><a href="services.html" class="footer-link">تطبيقات الموبايل</a></li>
+            <li><a href="services.html" class="footer-link">أنظمة SaaS والسحابة</a></li>
+            <li><a href="services.html" class="footer-link">الذكاء الاصطناعي</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal & Contact Column -->
+        <div>
+          <div class="footer-column-title">التواصل والحماية</div>
+          <ul class="footer-links">
+            <li><a href="contact.html" class="footer-link">اتصل بنا</a></li>
+            <li><a href="privacy.html" class="footer-link">سياسة الخصوصية</a></li>
+            <li><a href="terms.html" class="footer-link">الشروط والأحكام</a></li>
+            <li><a href="404.html" class="footer-link">حالة النظام السحابي</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 شركة Allurite للحلول البرمجية (Allurite Technologies Inc). جميع الحقوق محفوظة.</div>
+        <div style="display: flex; gap: var(--space-4);">
+          <a href="#" class="footer-link" aria-label="تويتر"><i data-lucide="twitter"></i></a>
+          <a href="#" class="footer-link" aria-label="جيت هاب"><i data-lucide="github"></i></a>
+          <a href="#" class="footer-link" aria-label="لينكد إن"><i data-lucide="linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

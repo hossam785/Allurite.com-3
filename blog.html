@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المدونة والرؤى التقنية — Allurite</title>
+  <meta name="description" content="اقرأ مقالات هندسية معمقة حول تحسين أداء Next.js، البنى التحتية السحابية لأنظمة SaaS، وتدريب نماذج الذكاء الاصطناعي بواسطة مهندسي Allurite.">
+  
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body data-theme="dark">
+
+  <div class="grid-pattern-bg"></div>
+  <div class="ambient-glow-orb ambient-glow-cyan" style="top: -60px; right: 25%;"></div>
+
+  <!-- FLOATING GLASS HEADER -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-logo-mark">
+          <i data-lucide="triangle" style="transform: rotate(180deg); fill: currentColor; width: 20px; height: 20px;"></i>
+        </div>
+        <span class="brand-logo-text" style="direction: ltr; display: inline-block;">Allu<span>rite</span></span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+          <li><a href="about.html" class="nav-link">من نحن</a></li>
+          <li><a href="services.html" class="nav-link">خدماتنا</a></li>
+          <li><a href="portfolio.html" class="nav-link">أعمالنا</a></li>
+          <li><a href="careers.html" class="nav-link">الوظائف</a></li>
+          <li><a href="blog.html" class="nav-link active">المدونة</a></li>
+          <li><a href="contact.html" class="nav-link">اتصل بنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">
+          <span>ابدأ مشروعك</span>
+          <i data-lucide="arrow-left"></i>
+        </a>
+
+        <button class="mobile-menu-toggle" aria-label="فتح القائمة">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER NAVIGATION -->
+  <div class="mobile-drawer">
+    <div>
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo-text" style="direction: ltr; display: inline-block;">Allu<span>rite</span></span>
+        </a>
+        <button class="mobile-drawer-close btn-icon" style="background:none; border:none; color:#FFF; cursor:pointer;">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">الرئيسية</a></li>
+        <li><a href="about.html" class="mobile-nav-link">من نحن</a></li>
+        <li><a href="services.html" class="mobile-nav-link">خدماتنا</a></li>
+        <li><a href="portfolio.html" class="mobile-nav-link">أعمالنا</a></li>
+        <li><a href="careers.html" class="mobile-nav-link">الوظائف</a></li>
+        <li><a href="blog.html" class="mobile-nav-link">المدونة</a></li>
+        <li><a href="contact.html" class="mobile-nav-link">اتصل بنا</a></li>
+      </ul>
+    </div>
+    <div style="margin-top: var(--space-8);">
+      <a href="contact.html" class="btn btn-primary" style="width: 100%;">احجز استشارة استراتيجية</a>
+    </div>
+  </div>
+  <div class="mobile-drawer-backdrop"></div>
+
+  <main>
+    <!-- BLOG HERO SECTION -->
+    <section class="hero-section" style="min-height: 45vh; padding-top: clamp(8rem, 12vw, 10rem);">
+      <div class="container">
+        <div class="hero-content">
+          <span class="section-tag reveal-up">الرؤى والابتكارات الهندسية</span>
+          <h1 class="hero-title reveal-up">
+            الفكر المعماري و <span class="text-gradient-cyan">ابتكارات الذكاء الاصطناعي</span>
+          </h1>
+          <p class="hero-subtitle reveal-up">
+            رؤى تقنية معمقة حول توسيع البنى السحابية، تدريب نماذج الـ LLMs، تحسين أداء الواجهات الرقمية، وأمان الأنظمة المتقدمة.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED ARTICLE SHOWCASE -->
+    <section class="section section-sm">
+      <div class="container">
+        <div class="glass-card reveal-scale" style="padding:var(--space-8); background: linear-gradient(135deg, rgba(0, 210, 255, 0.1) 0%, var(--glass-bg) 100%);">
+          <div class="grid grid-cols-2 items-center" style="gap:var(--space-8);">
+            <div>
+              <div style="display:flex; gap:var(--space-3); margin-bottom:var(--space-3); align-items:center;">
+                <span class="badge badge-purple">المقال الرئيسي البارز</span>
+                <span style="font-size:var(--fs-xs); color:var(--text-muted);">قراءة 6 دقائق • يوليو 2026</span>
+              </div>
+              <h2 style="font-size:var(--fs-3xl); margin-bottom:var(--space-4);">تدريب نماذج الـ LLMs للمؤسسات: مقارنة RAG مع الضبط الدقيق Fine-Tuning</h2>
+              <p style="margin-bottom:var(--space-6);">دراسة معيارية شاملة تحلل كفاءة التكلفة، دقة الإجابات، والحد من الهلوسة عند تطبيق أنظمة التوليد المعزز RAG مقابل تدريب أوزان النماذج المخصصة.</p>
+              <div style="display:flex; align-items:center; gap:var(--space-4);">
+                <div style="width:40px; height:40px; border-radius:50%; background:var(--primary); color:#040914; font-weight:bold; display:flex; align-items:center; justify-content:center;">ER</div>
+                <div>
+                  <div style="font-size:var(--fs-sm); font-weight:var(--fw-bold);">د. إلينا روستوفا</div>
+                  <div style="font-size:var(--fs-xs); color:var(--text-muted);">نائب رئيس أبحاث الذكاء الاصطناعي</div>
+                </div>
+              </div>
+            </div>
+            <div style="background:var(--bg-surface); border:1px solid var(--border-medium); border-radius:var(--radius-xl); padding:var(--space-8); text-align:center;">
+              <i data-lucide="sparkles" style="width:72px; height:72px; color:#A78BFA; margin-bottom:16px;"></i>
+              <h3 class="h4">اقرأ الورقة المعمارية الكاملة</h3>
+              <a href="#" class="btn btn-primary btn-sm" style="margin-top:var(--space-4);">قراءة المقال</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTICLES GRID WITH TABS -->
+    <section class="section">
+      <div class="container tabs-wrapper">
+        
+        <div class="tabs-nav">
+          <button class="tab-btn is-active" data-tab="blog-all">كافة المقالات</button>
+          <button class="tab-btn" data-tab="blog-ai">الذكاء الاصطناعي</button>
+          <button class="tab-btn" data-tab="blog-saas">بنية أنظمة SaaS</button>
+          <button class="tab-btn" data-tab="blog-web">أداء الويب</button>
+        </div>
+
+        <div id="blog-all" class="tab-content is-active">
+          <div class="blog-grid">
+
+            <!-- Post 1 -->
+            <div class="glass-card blog-card reveal-up">
+              <div>
+                <div class="blog-meta">
+                  <span class="badge badge-cyan">أداء الويب</span>
+                  <span>4 دقائق قراءة</span>
+                </div>
+                <h3 class="h4" style="margin-bottom:var(--space-3);">تحسين Server Actions في Next.js 15 لتحقيق سرعة استجابة أقل من 100ms</h3>
+                <p style="font-size:var(--fs-sm); color:var(--text-secondary);">كيف حققنا نتائج 99+ على مقياس Google Lighthouse باستخدام البث الديناميكي والتخزين السحابي المؤقت.</p>
+              </div>
+              <div style="margin-top:var(--space-6); border-top:1px solid var(--border-light); padding-top:var(--space-4); display:flex; justify-content:space-between; align-items:center;">
+                <span style="font-size:var(--fs-xs); color:var(--text-muted);">بقلم إلكسندر فانس</span>
+                <a href="#" style="font-size:var(--fs-xs); font-weight:var(--fw-bold); color:var(--primary);">قراءة ←</a>
+              </div>
+            </div>
+
+            <!-- Post 2 -->
+            <div class="glass-card blog-card reveal-up">
+              <div>
+                <div class="blog-meta">
+                  <span class="badge badge-outline">بنية أنظمة SaaS</span>
+                  <span>8 دقائق قراءة</span>
+                </div>
+                <h3 class="h4" style="margin-bottom:var(--space-3);">تصميم قواعد بيانات SaaS متعددة المستأجرين مع حماية كاملة للبيانات</h3>
+                <p style="font-size:var(--fs-sm); color:var(--text-secondary);">مقارنة بين سياسات الأمان على مستوى السطر RLS وعزل الجداول في قواعد بيانات PostgreSQL.</p>
+              </div>
+              <div style="margin-top:var(--space-6); border-top:1px solid var(--border-light); padding-top:var(--space-4); display:flex; justify-content:space-between; align-items:center;">
+                <span style="font-size:var(--fs-xs); color:var(--text-muted);">بقلم ديفيد ستيرلينج</span>
+                <a href="#" style="font-size:var(--fs-xs); font-weight:var(--fw-bold); color:var(--primary);">قراءة ←</a>
+              </div>
+            </div>
+
+            <!-- Post 3 -->
+            <div class="glass-card blog-card reveal-up">
+              <div>
+                <div class="blog-meta">
+                  <span class="badge badge-purple">الذكاء الاصطناعي</span>
+                  <span>5 دقائق قراءة</span>
+                </div>
+                <h3 class="h4" style="margin-bottom:var(--space-3);">بناء وكلاء دعم العملاء المستقلين باستخدام LangChain و OpenAI</h3>
+                <p style="font-size:var(--fs-sm); color:var(--text-secondary);">كيفية بناء مسارات استدلال متعددة التمريرات ومعالجة الاستثناءات في البيئات الإنتاجية الحية.</p>
+              </div>
+              <div style="margin-top:var(--space-6); border-top:1px solid var(--border-light); padding-top:var(--space-4); display:flex; justify-content:space-between; align-items:center;">
+                <span style="font-size:var(--fs-xs); color:var(--text-muted);">بقلم د. إلينا روستوفا</span>
+                <a href="#" style="font-size:var(--fs-xs); font-weight:var(--fw-bold); color:var(--primary);">قراءة ←</a>
+              </div>
+            </div>
+
+            <!-- Post 4 -->
+            <div class="glass-card blog-card reveal-up">
+              <div>
+                <div class="blog-meta">
+                  <span class="badge badge-outline">DevOps والسحابة</span>
+                  <span>7 دقائق قراءة</span>
+                </div>
+                <h3 class="h4" style="margin-bottom:var(--space-3);">الأمان الثنائي Zero-Trust في البنى السحابية وتجهيز تدقيق SOC2</h3>
+                <p style="font-size:var(--fs-sm); color:var(--text-secondary);">دليل المطورين لتطبيق سياسات الأمان التلقائية مع Terraform وإدارة الأسرار المشفرة.</p>
+              </div>
+              <div style="margin-top:var(--space-6); border-top:1px solid var(--border-light); padding-top:var(--space-4); display:flex; justify-content:space-between; align-items:center;">
+                <span style="font-size:var(--fs-xs); color:var(--text-muted);">بقلم ماركوس تشن</span>
+                <a href="#" style="font-size:var(--fs-xs); font-weight:var(--fw-bold); color:var(--primary);">قراءة ←</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NEWSLETTER SIGNUP -->
+    <section class="section" style="background: var(--bg-surface-elevated);">
+      <div class="container container-md text-center">
+        <div class="glass-card" style="padding:var(--space-10);">
+          <i data-lucide="mail" style="width:48px; height:48px; color:var(--primary); margin-bottom:16px;"></i>
+          <h2>اشترك في النشرة التقنية لـ Allurite</h2>
+          <p style="margin: 0 auto var(--space-6) auto;">احصل على أحدث الرؤى المعمارية، الدراسات المعيارية، والإصدارات مفتوحة المصدر مباشرة في بريدك.</p>
+          <form data-ajax="true" style="display:flex; gap:var(--space-3); max-width:480px; margin:0 auto; flex-wrap:wrap;">
+            <input type="email" class="form-input" placeholder="أدخل بريدك الإلكتروني..." required style="flex:1;">
+            <button type="submit" class="btn btn-primary">اشتراك</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LUXURY FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom: var(--space-4);">
+            <div class="brand-logo-mark">
+              <i data-lucide="triangle" style="transform: rotate(180deg); fill: currentColor; width: 18px; height: 18px;"></i>
+            </div>
+            <span class="brand-logo-text" style="direction: ltr; display: inline-block;">Allu<span>rite</span></span>
+          </a>
+          <p style="font-size: var(--fs-sm); max-width: 320px;">
+            شركة برمجيات متخصصة في تطوير المنصات الرقمية الحديثة، تطبيقات الموبايل، أنظمة SaaS السحابية، وحلول الذكاء الاصطناعي للشركات.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-column-title">الشركة</div>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">من نحن</a></li>
+            <li><a href="services.html" class="footer-link">خدماتنا</a></li>
+            <li><a href="portfolio.html" class="footer-link">أعمالنا</a></li>
+            <li><a href="careers.html" class="footer-link">الوظائف</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-column-title">الحلول</div>
+          <ul class="footer-links">
+            <li><a href="services.html" class="footer-link">هندسة الويب</a></li>
+            <li><a href="services.html" class="footer-link">تطبيقات الموبايل</a></li>
+            <li><a href="services.html" class="footer-link">أنظمة SaaS والسحابة</a></li>
+            <li><a href="services.html" class="footer-link">الذكاء الاصطناعي</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-column-title">التواصل والحماية</div>
+          <ul class="footer-links">
+            <li><a href="contact.html" class="footer-link">اتصل بنا</a></li>
+            <li><a href="privacy.html" class="footer-link">سياسة الخصوصية</a></li>
+            <li><a href="terms.html" class="footer-link">الشروط والأحكام</a></li>
+            <li><a href="404.html" class="footer-link">حالة النظام السحابي</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 شركة Allurite للحلول البرمجية (Allurite Technologies Inc). جميع الحقوق محفوظة.</div>
+        <div style="display: flex; gap: var(--space-4);">
+          <a href="#" class="footer-link"><i data-lucide="twitter"></i></a>
+          <a href="#" class="footer-link"><i data-lucide="github"></i></a>
+          <a href="#" class="footer-link"><i data-lucide="linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
