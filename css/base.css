@@ -268,11 +268,38 @@ body.cursor-hover .custom-cursor-outline {
   }
 }
 
-/* Lucide Icons Base Styling & Fallback */
-i[data-lucide], svg.lucide {
+/* Lucide Icons Base Styling & Responsive Fallback */
+i[data-lucide] {
   display: inline-block;
   vertical-align: middle;
-  width: 1em;
-  height: 1em;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+svg.lucide {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
   stroke-width: 2;
+}
+
+/* Default to 1.5rem (24px) if no explicit width or height style is specified */
+svg.lucide:not([style*="width"]):not([width]) {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+svg.lucide:not([style*="height"]):not([height]) {
+  height: 1.5rem;
+}
+
+/* Responsive scaling for large decorative icons on mobile viewports */
+@media (max-width: 768px) {
+  svg.lucide[style*="72px"] {
+    width: 48px !important;
+    height: 48px !important;
+  }
+  svg.lucide[style*="64px"] {
+    width: 42px !important;
+    height: 42px !important;
+  }
 }

@@ -186,7 +186,7 @@
   }
 
   .brand-logo-text {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
   }
 
   /* Hide CTA button inside mobile header to prevent overlapping with logo */
@@ -195,8 +195,23 @@
   }
 
   .mobile-menu-toggle {
-    width: 38px;
-    height: 38px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .mobile-drawer {
+    left: 0.75rem;
+    right: 0.75rem;
+    padding: var(--space-4);
+    max-height: calc(100vh - 85px);
+  }
+
+  .mobile-drawer.is-active {
+    top: 68px;
+  }
+
+  .site-header.is-scrolled + .mobile-drawer.is-active {
+    top: 62px;
   }
 }
 
@@ -227,17 +242,6 @@
   max-height: 80vh;
   overflow-y: auto;
   pointer-events: none;
-}
-
-.mobile-drawer.is-active {
-  top: 80px; /* Slides down right below mobile header bar */
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-}
-
-.site-header.is-scrolled + .mobile-drawer.is-active {
-  top: 72px;
 }
 
 .mobile-drawer-backdrop {
@@ -713,4 +717,17 @@
   gap: var(--space-4);
   font-size: var(--fs-sm);
   color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+  }
+  
+  .footer-bottom > div {
+    display: flex;
+    justify-content: center;
+  }
 }

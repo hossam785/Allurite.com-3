@@ -18,9 +18,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   initLucideIcons();
   window.addEventListener('load', initLucideIcons);
-  // Retry after 500ms and 1500ms in case CDN script loads asynchronously
-  setTimeout(initLucideIcons, 500);
-  setTimeout(initLucideIcons, 1500);
+  window.addEventListener('resize', initLucideIcons);
+  window.addEventListener('orientationchange', initLucideIcons);
+  setTimeout(initLucideIcons, 300);
+  setTimeout(initLucideIcons, 1000);
 
   /* ------------------------------------------------------------------------
      2. ACCORDION CONTROLLER
