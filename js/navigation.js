@@ -36,16 +36,19 @@
       if (header) header.classList.add('menu-open');
       if (mobileDrawer) mobileDrawer.classList.add('is-active');
       if (mobileBackdrop) mobileBackdrop.classList.add('is-active');
+      document.body.style.overflow = 'hidden';
     }
 
     function closeMobileMenu() {
       if (header) header.classList.remove('menu-open');
       if (mobileDrawer) mobileDrawer.classList.remove('is-active');
       if (mobileBackdrop) mobileBackdrop.classList.remove('is-active');
+      document.body.style.overflow = '';
     }
 
     if (mobileToggle) {
       mobileToggle.addEventListener('click', (e) => {
+        e.preventDefault();
         e.stopPropagation();
         if (mobileDrawer && mobileDrawer.classList.contains('is-active')) {
           closeMobileMenu();
